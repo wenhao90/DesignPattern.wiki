@@ -105,7 +105,7 @@ static {
   ConnectionPool.addConnections(4);
 }
 ```
-4. 就是我们熟悉的获取连接了。
+4.就是我们熟悉的获取连接了。
 ```
 public void test() {
      Connection c = null;
